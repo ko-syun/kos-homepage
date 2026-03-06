@@ -1,29 +1,48 @@
 "use client";
 
 import AnimatedSection from "./AnimatedSection";
+import { useLanguage } from "../lib/LanguageContext";
 
-const highlights = [
-  {
-    label: "Focus",
-    value: "AI Agents & Apps",
-    icon: "◈",
-    color: "indigo",
-  },
-  {
-    label: "Location",
-    value: "Japan",
-    icon: "◎",
-    color: "cyan",
-  },
-  {
-    label: "Status",
-    value: "Building",
-    icon: "◉",
-    color: "violet",
-  },
+const TECH_BADGES = [
+  "AI Agents",
+  "LLM / RAG",
+  "TypeScript",
+  "React Native",
+  "Next.js",
+  "Python",
+  "Firebase",
+  "Expo",
 ];
 
+const CARD_COLORS = ["indigo", "cyan", "violet"] as const;
+type CardColor = (typeof CARD_COLORS)[number];
+
+const CARD_ICONS = ["◈", "◎", "◉"] as const;
+
 export default function About() {
+  const { t } = useLanguage();
+
+  const highlights = [
+    {
+      label: t.about.highlights.focusLabel,
+      value: t.about.highlights.focusValue,
+      icon: CARD_ICONS[0],
+      color: CARD_COLORS[0],
+    },
+    {
+      label: t.about.highlights.locationLabel,
+      value: t.about.highlights.locationValue,
+      icon: CARD_ICONS[1],
+      color: CARD_COLORS[1],
+    },
+    {
+      label: t.about.highlights.statusLabel,
+      value: t.about.highlights.statusValue,
+      icon: CARD_ICONS[2],
+      color: CARD_COLORS[2],
+    },
+  ];
+
   return (
     <section id="about" className="py-32 relative overflow-hidden">
       {/* Subtle background */}
@@ -35,46 +54,29 @@ export default function About() {
           <div>
             <AnimatedSection>
               <span className="text-xs font-semibold tracking-widest uppercase text-indigo-400 mb-4 block">
-                About
+                {t.about.label}
               </span>
               <h2 className="text-4xl sm:text-5xl font-bold text-white leading-tight mb-6">
-                Building things{" "}
-                <span className="gradient-text-accent">that matter.</span>
+                {t.about.title1}{" "}
+                <span className="gradient-text-accent">{t.about.title2}</span>
               </h2>
             </AnimatedSection>
 
             <AnimatedSection delay={0.1}>
               <p className="text-zinc-400 text-lg leading-relaxed mb-4">
-                Software Engineer and founder of{" "}
-                <span className="text-zinc-200 font-medium">合同会社ＫｏＳ</span>.
-                I build AI-powered products and design multi-agent systems that
-                automate real workflows — not demos, but tools people actually use
-                every day.
+                {t.about.p1}
               </p>
             </AnimatedSection>
 
             <AnimatedSection delay={0.2}>
               <p className="text-zinc-400 text-lg leading-relaxed mb-6">
-                Passionate about AI agents, LLM orchestration, and bringing
-                autonomous systems into production. From mobile apps to
-                AI-driven platforms, I ship fast and iterate with real users.
-                Currently focused on AI adoption strategy and building the
-                next generation of intelligent tools.
+                {t.about.p2}
               </p>
             </AnimatedSection>
 
             <AnimatedSection delay={0.3}>
               <div className="flex flex-wrap gap-2">
-                {[
-                  "AI Agents",
-                  "LLM / RAG",
-                  "TypeScript",
-                  "React Native",
-                  "Next.js",
-                  "Python",
-                  "Firebase",
-                  "Expo",
-                ].map((tech) => (
+                {TECH_BADGES.map((tech) => (
                   <span key={tech} className="tech-badge">
                     {tech}
                   </span>
@@ -132,13 +134,13 @@ export default function About() {
                   }}
                 />
                 <p className="relative text-xs text-indigo-400 uppercase tracking-wider font-medium mb-1">
-                  Company
+                  {t.about.companyLabel}
                 </p>
                 <p className="relative text-2xl font-bold text-white">
                   合同会社ＫｏＳ
                 </p>
                 <p className="relative text-sm text-zinc-400 mt-1">
-                  KoS LLC · dokos.dev
+                  {t.about.companySubtitle}
                 </p>
               </div>
             </AnimatedSection>

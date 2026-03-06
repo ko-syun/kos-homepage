@@ -2,54 +2,52 @@
 
 import AnimatedSection from "./AnimatedSection";
 import ProjectCard from "./ProjectCard";
-
-// Screenshot path reference:
-// /Users/gujun/clawd/weather-app/screenshots/appstore/01_home_top.png
-
-const projects = [
-  {
-    title: "Atsusamu",
-    titleJa: "あつさむ",
-    description:
-      "A weather app that suggests daily outfits based on feels-like temperature and your personal cold/heat sensitivity. Uses AI to learn your preferences over time.",
-    tech: ["React Native", "Expo", "TypeScript", "Firebase"],
-    category: "Weather / Lifestyle",
-    status: "released" as const,
-    statusLabel: "App Store",
-    link: undefined,
-    imagePlaceholder: "☀️",
-    imageComment: "// Screenshot: /Users/gujun/clawd/weather-app/screenshots/appstore/01_home_top.png",
-    accentColor: "indigo" as const,
-  },
-  {
-    title: "Thought Articulator",
-    titleJa: undefined,
-    description:
-      "An AI-powered journaling app that helps you articulate your thoughts clearly through conversational prompts. Think better. Write better.",
-    tech: ["Web App", "AI"],
-    category: "Productivity / AI",
-    status: "live" as const,
-    statusLabel: "Live",
-    link: "https://thoughtartic.xyz/",
-    imagePlaceholder: "💭",
-    accentColor: "cyan" as const,
-  },
-  {
-    title: "Nemuke",
-    titleJa: undefined,
-    description: "Something new is in the works. Stay tuned.",
-    tech: [],
-    category: "Coming Soon",
-    status: "coming-soon" as const,
-    statusLabel: "Coming Soon",
-    link: undefined,
-    imagePlaceholder: "🌙",
-    accentColor: "violet" as const,
-    isComingSoon: true,
-  },
-];
+import { useLanguage } from "../lib/LanguageContext";
 
 export default function Projects() {
+  const { t } = useLanguage();
+  const p = t.projects;
+
+  const projects = [
+    {
+      title: "Atsusamu",
+      titleJa: "あつさむ",
+      description: p.items.atsusamu.description,
+      tech: ["React Native", "Expo", "TypeScript", "Firebase"],
+      category: p.items.atsusamu.category,
+      status: "released" as const,
+      statusLabel: p.statusLabels.released,
+      link: undefined,
+      imagePlaceholder: "☀️",
+      accentColor: "indigo" as const,
+    },
+    {
+      title: "Thought Articulator",
+      titleJa: undefined,
+      description: p.items.thoughtArticulator.description,
+      tech: ["Web App", "AI"],
+      category: p.items.thoughtArticulator.category,
+      status: "live" as const,
+      statusLabel: p.statusLabels.live,
+      link: "https://thoughtartic.xyz/",
+      imagePlaceholder: "💭",
+      accentColor: "cyan" as const,
+    },
+    {
+      title: "Nemuke",
+      titleJa: undefined,
+      description: p.items.nemuke.description,
+      tech: [],
+      category: p.items.nemuke.category,
+      status: "coming-soon" as const,
+      statusLabel: p.statusLabels.comingSoon,
+      link: undefined,
+      imagePlaceholder: "🌙",
+      accentColor: "violet" as const,
+      isComingSoon: true,
+    },
+  ];
+
   return (
     <section id="projects" className="py-32 relative overflow-hidden">
       {/* Background */}
@@ -65,15 +63,14 @@ export default function Projects() {
         {/* Section header */}
         <AnimatedSection className="text-center mb-16">
           <span className="text-xs font-semibold tracking-widest uppercase text-indigo-400 mb-4 block">
-            Projects
+            {p.label}
           </span>
           <h2 className="text-4xl sm:text-5xl font-bold text-white leading-tight mb-4">
-            Things I&apos;ve{" "}
-            <span className="gradient-text">built.</span>
+            {p.title1}{" "}
+            <span className="gradient-text">{p.title2}</span>
           </h2>
           <p className="max-w-lg mx-auto text-zinc-400 text-lg">
-            From weather apps to AI journaling tools — real products shipped to
-            real users.
+            {p.description}
           </p>
         </AnimatedSection>
 
@@ -87,13 +84,14 @@ export default function Projects() {
         {/* Bottom note */}
         <AnimatedSection delay={0.3} className="text-center mt-12">
           <p className="text-zinc-600 text-sm">
-            More projects on{" "}
+            {p.githubBefore}{" "}
             <a
               href="#"
               className="text-zinc-400 hover:text-zinc-200 transition-colors link-hover"
             >
               GitHub ↗
             </a>
+            {p.githubAfter && <> {p.githubAfter}</>}
           </p>
         </AnimatedSection>
       </div>

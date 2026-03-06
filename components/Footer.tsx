@@ -1,4 +1,10 @@
+"use client";
+
+import { useLanguage } from "../lib/LanguageContext";
+
 export default function Footer() {
+  const { t } = useLanguage();
+
   return (
     <footer className="border-t border-zinc-800/60 py-8">
       <div className="max-w-5xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
@@ -19,13 +25,13 @@ export default function Footer() {
             href="/legal"
             className="hover:text-zinc-300 transition-colors duration-200"
           >
-            Legal
+            {t.footer.legal}
           </a>
           <a
             href="/privacy"
             className="hover:text-zinc-300 transition-colors duration-200"
           >
-            Privacy
+            {t.footer.privacy}
           </a>
           <a
             href="https://x.com/kossssss888"

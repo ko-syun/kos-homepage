@@ -132,9 +132,7 @@ export default function ProjectCard({
           {/* Image placeholder with comment */}
           <div className="text-center opacity-40">
             <div className="text-5xl mb-2">{imagePlaceholder}</div>
-            <p className="text-xs text-zinc-500">
-              {status === "coming-soon" ? "Coming Soon" : "Screenshot"}
-            </p>
+            <p className="text-xs text-zinc-500">{statusLabel}</p>
           </div>
 
           {/* Status badge */}
@@ -144,7 +142,7 @@ export default function ProjectCard({
                 className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold border badge-pulse ${accent.badge}`}
               >
                 <span className={`w-1.5 h-1.5 rounded-full ${accent.dot}`} />
-                Coming Soon
+                {statusLabel}
               </span>
             ) : status === "released" ? (
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold border bg-green-500/15 text-green-300 border-green-500/25">

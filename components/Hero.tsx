@@ -2,6 +2,7 @@
 
 import { motion, type Variants } from "framer-motion";
 import MagneticButton from "./MagneticButton";
+import { useLanguage } from "../lib/LanguageContext";
 
 const containerVariants: Variants = {
   hidden: {},
@@ -23,6 +24,8 @@ const itemVariants: Variants = {
 };
 
 export default function Hero() {
+  const { t } = useLanguage();
+
   const scrollToProjects = () => {
     document.querySelector("#projects")?.scrollIntoView({ behavior: "smooth" });
   };
@@ -71,7 +74,7 @@ export default function Hero() {
         <motion.div variants={itemVariants} className="flex justify-center mb-8">
           <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-indigo-500/30 bg-indigo-500/10 text-indigo-300 text-sm font-medium">
             <span className="w-1.5 h-1.5 rounded-full bg-indigo-400 badge-pulse" />
-            Software Engineer & Founder · Japan
+            {t.hero.badge}
           </span>
         </motion.div>
 
@@ -80,16 +83,16 @@ export default function Hero() {
           <h1 className="text-5xl sm:text-7xl md:text-8xl font-bold tracking-tight leading-none">
             <span className="gradient-text">Jun Gu</span>
           </h1>
-          <p className="mt-2 text-lg text-zinc-500 font-medium tracking-widest uppercase">
-            合同会社ＫｏＳ
+          <p className="mt-2 text-lg text-zinc-500 font-medium tracking-widest">
+            {t.companyName}
           </p>
         </motion.div>
 
         {/* Tagline */}
         <motion.div variants={itemVariants} className="mb-6">
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-zinc-100 leading-tight">
-            Ship fast.{" "}
-            <span className="gradient-text-accent">Solve real problems.</span>
+            {t.hero.tagline1}{" "}
+            <span className="gradient-text-accent">{t.hero.tagline2}</span>
           </h2>
         </motion.div>
 
@@ -98,8 +101,7 @@ export default function Hero() {
           variants={itemVariants}
           className="max-w-xl mx-auto text-zinc-400 text-lg leading-relaxed mb-10"
         >
-          Building apps that matter — from mobile to web. Turning ideas into
-          products people actually use.
+          {t.hero.description}
         </motion.p>
 
         {/* CTA buttons */}
@@ -111,13 +113,13 @@ export default function Hero() {
             onClick={scrollToProjects}
             className="group px-8 py-3.5 bg-gradient-to-r from-indigo-500 to-violet-600 text-white font-semibold rounded-full hover:from-indigo-400 hover:to-violet-500 transition-all duration-300 shadow-lg shadow-indigo-500/25 hover:shadow-indigo-500/40 hover:scale-105 text-sm"
           >
-            View Projects
+            {t.hero.viewProjects}
           </MagneticButton>
           <MagneticButton
             onClick={scrollToContact}
             className="px-8 py-3.5 border border-zinc-700 text-zinc-300 font-semibold rounded-full hover:border-zinc-500 hover:text-white hover:bg-zinc-800/60 transition-all duration-300 text-sm"
           >
-            Get in Touch
+            {t.hero.getInTouch}
           </MagneticButton>
         </motion.div>
 
@@ -151,7 +153,7 @@ export default function Hero() {
         transition={{ delay: 1.5, duration: 0.8 }}
         className="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-zinc-600"
       >
-        <span className="text-xs tracking-widest uppercase">Scroll</span>
+        <span className="text-xs tracking-widest uppercase">{t.hero.scroll}</span>
         <motion.div
           animate={{ y: [0, 8, 0] }}
           transition={{ duration: 1.5, repeat: Infinity, ease: "easeInOut" }}
