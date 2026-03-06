@@ -14,6 +14,7 @@ interface ProjectCardProps {
   link?: string;
   imagePlaceholder?: string;
   imageComment?: string;
+  imageSrc?: string;
   accentColor?: "indigo" | "cyan" | "violet" | "pink";
   isComingSoon?: boolean;
   index: number;
@@ -64,6 +65,7 @@ export default function ProjectCard({
   statusLabel,
   link,
   imagePlaceholder,
+  imageSrc,
   accentColor = "indigo",
   isComingSoon = false,
   index,
@@ -129,11 +131,18 @@ export default function ProjectCard({
           className={`relative h-48 bg-gradient-to-br ${accent.gradient} border-b border-zinc-800 flex items-center justify-center overflow-hidden`}
           style={{ transform: "translateZ(20px)" }}
         >
-          {/* Image placeholder with comment */}
-          <div className="text-center opacity-40">
-            <div className="text-5xl mb-2">{imagePlaceholder}</div>
-            <p className="text-xs text-zinc-500">{statusLabel}</p>
-          </div>
+          {imageSrc ? (
+            <img
+              src={imageSrc}
+              alt={title}
+              className="absolute inset-0 w-full h-full object-cover object-top opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500"
+            />
+          ) : (
+            <div className="text-center opacity-40">
+              <div className="text-5xl mb-2">{imagePlaceholder}</div>
+              <p className="text-xs text-zinc-500">{statusLabel}</p>
+            </div>
+          )}
 
           {/* Status badge */}
           <div className="absolute top-4 right-4">

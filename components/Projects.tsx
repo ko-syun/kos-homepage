@@ -17,8 +17,9 @@ export default function Projects() {
       category: p.items.atsusamu.category,
       status: "released" as const,
       statusLabel: p.statusLabels.released,
-      link: undefined,
+      link: "https://apps.apple.com/jp/app/%E3%81%82%E3%81%A4%E3%81%95%E3%82%80/id6758752165",
       imagePlaceholder: "☀️",
+      imageSrc: "/images/projects/atsusamu.png",
       accentColor: "indigo" as const,
     },
     {
@@ -31,6 +32,7 @@ export default function Projects() {
       statusLabel: p.statusLabels.live,
       link: "https://thoughtartic.xyz/",
       imagePlaceholder: "💭",
+      imageSrc: "/images/projects/thoughtartic.jpg",
       accentColor: "cyan" as const,
     },
     {
