@@ -5,7 +5,7 @@ import AnimatedSection from "./AnimatedSection";
 const highlights = [
   {
     label: "Focus",
-    value: "Mobile & Web",
+    value: "AI Agents & Apps",
     icon: "◈",
     color: "indigo",
   },
@@ -46,28 +46,33 @@ export default function About() {
             <AnimatedSection delay={0.1}>
               <p className="text-zinc-400 text-lg leading-relaxed mb-4">
                 Software Engineer and founder of{" "}
-                <span className="text-zinc-200 font-medium">合同会社KoS</span>.
-                I build apps that solve everyday problems — apps that are
-                practical, fast, and enjoyable to use.
+                <span className="text-zinc-200 font-medium">合同会社ＫｏＳ</span>.
+                I build AI-powered products and design multi-agent systems that
+                automate real workflows — not demos, but tools people actually use
+                every day.
               </p>
             </AnimatedSection>
 
             <AnimatedSection delay={0.2}>
               <p className="text-zinc-400 text-lg leading-relaxed mb-6">
-                Based in Japan, I work across the full stack — from React Native
-                mobile apps to web platforms. I care about shipping quickly,
-                learning from real users, and iterating toward something great.
+                Passionate about AI agents, LLM orchestration, and bringing
+                autonomous systems into production. From mobile apps to
+                AI-driven platforms, I ship fast and iterate with real users.
+                Currently focused on AI adoption strategy and building the
+                next generation of intelligent tools.
               </p>
             </AnimatedSection>
 
             <AnimatedSection delay={0.3}>
               <div className="flex flex-wrap gap-2">
                 {[
-                  "React Native",
+                  "AI Agents",
+                  "LLM / RAG",
                   "TypeScript",
+                  "React Native",
                   "Next.js",
+                  "Python",
                   "Firebase",
-                  "Node.js",
                   "Expo",
                 ].map((tech) => (
                   <span key={tech} className="tech-badge">
@@ -130,7 +135,7 @@ export default function About() {
                   Company
                 </p>
                 <p className="relative text-2xl font-bold text-white">
-                  合同会社KoS
+                  合同会社ＫｏＳ
                 </p>
                 <p className="relative text-sm text-zinc-400 mt-1">
                   KoS LLC · dokos.dev

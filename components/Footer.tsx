@@ -9,7 +9,7 @@ export default function Footer() {
           </div>
           <p className="text-sm text-zinc-500">
             © 2026{" "}
-            <span className="text-zinc-400">合同会社KoS</span>
+            <span className="text-zinc-400">合同会社ＫｏＳ</span>
           </p>
         </div>
 

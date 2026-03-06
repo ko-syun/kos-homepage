@@ -81,7 +81,7 @@ export default function Hero() {
             <span className="gradient-text">Jun Gu</span>
           </h1>
           <p className="mt-2 text-lg text-zinc-500 font-medium tracking-widest uppercase">
-            合同会社KoS
+            合同会社ＫｏＳ
           </p>
         </motion.div>
 
