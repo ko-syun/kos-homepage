@@ -50,6 +50,7 @@ export interface Translations {
       atsusamu: { description: string; category: string };
       thoughtArticulator: { description: string; category: string };
       nemuke: { description: string; category: string };
+      japanSeasons: { description: string; category: string };
     };
   };
   contact: {
@@ -151,6 +152,11 @@ export const translations: Record<Locale, Translations> = {
         nemuke: {
           description: "Something new is in the works. Stay tuned.",
           category: "Coming Soon",
+        },
+        japanSeasons: {
+          description:
+            "REST API for Japanese seasonal data: cherry blossom forecasts, autumn foliage tracking, and festival listings. Built for AI agents and developers.",
+          category: "API / SaaS",
         },
       },
     },
@@ -254,6 +260,11 @@ export const translations: Record<Locale, Translations> = {
           description: "新しいものを作っています。お楽しみに。",
           category: "近日公開",
         },
+        japanSeasons: {
+          description:
+            "桜の開花予測、紅葉追跡、祭り検索など日本の季節データを提供するREST API。AIエージェントと開発者向け。",
+          category: "API / SaaS",
+        },
       },
     },
     contact: {
@@ -355,6 +366,11 @@ export const translations: Record<Locale, Translations> = {
         nemuke: {
           description: "新项目正在开发中，敬请期待。",
           category: "即将推出",
+        },
+        japanSeasons: {
+          description:
+            "提供日本季节数据的REST API：樱花开花预测、红叶追踪、节日搜索。专为AI代理和开发者打造。",
+          category: "API / SaaS",
         },
       },
     },

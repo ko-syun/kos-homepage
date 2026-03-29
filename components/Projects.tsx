@@ -36,6 +36,18 @@ export default function Projects() {
       accentColor: "cyan" as const,
     },
     {
+      title: "Japan Seasons API",
+      titleJa: undefined,
+      description: p.items.japanSeasons.description,
+      tech: ["Cloudflare Workers", "Hono", "D1", "MCP", "Stripe"],
+      category: p.items.japanSeasons.category,
+      status: "live" as const,
+      statusLabel: p.statusLabels.live,
+      link: "https://jpseasons.dokos.dev",
+      imagePlaceholder: "🌸",
+      accentColor: "indigo" as const,
+    },
+    {
       title: "Nemuke",
       titleJa: undefined,
       description: p.items.nemuke.description,
