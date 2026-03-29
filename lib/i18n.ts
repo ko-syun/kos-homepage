@@ -99,11 +99,11 @@ export const translations: Record<Locale, Translations> = {
       sayHi: "Say Hi →",
     },
     hero: {
-      badge: "Software Engineer & Founder · Japan",
+      badge: "AI Software Engineer & Founder · Japan",
       tagline1: "Ship fast.",
       tagline2: "Solve real problems.",
       description:
-        "Building apps that matter — from mobile to web. Turning ideas into products people actually use.",
+        "Japan-based software engineer building AI-powered apps and multi-agent systems. From React Native mobile apps to Next.js web platforms — turning ideas into products people actually use.",
       viewProjects: "View Projects",
       getInTouch: "Get in Touch",
       scroll: "Scroll",
