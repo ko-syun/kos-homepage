@@ -48,7 +48,6 @@ export interface Translations {
     };
     items: {
       atsusamu: { description: string; category: string };
-      thoughtArticulator: { description: string; category: string };
       nemuke: { description: string; category: string };
       japanSeasons: { description: string; category: string };
     };
@@ -130,7 +129,7 @@ export const translations: Record<Locale, Translations> = {
       title1: "Things I've",
       title2: "built.",
       description:
-        "From weather apps to AI journaling tools — real products shipped to real users.",
+        "From weather apps to seasonal data APIs — real products shipped to real users.",
       githubBefore: "More projects on",
       githubAfter: "",
       statusLabels: {
@@ -143,11 +142,6 @@ export const translations: Record<Locale, Translations> = {
           description:
             "A weather app that suggests daily outfits based on feels-like temperature and your personal cold/heat sensitivity. Uses AI to learn your preferences over time.",
           category: "Weather / Lifestyle",
-        },
-        thoughtArticulator: {
-          description:
-            "An AI-powered journaling app that helps you articulate your thoughts clearly through conversational prompts. Think better. Write better.",
-          category: "Productivity / AI",
         },
         nemuke: {
           description: "Something new is in the works. Stay tuned.",
@@ -237,7 +231,7 @@ export const translations: Record<Locale, Translations> = {
       title1: "これまでに",
       title2: "作ったもの。",
       description:
-        "天気アプリからAIジャーナリングツールまで — 実際のユーザーに届けたプロダクト。",
+        "天気アプリから季節データAPIまで — 実際のユーザーに届けたプロダクト。",
       githubBefore: "GitHub",
       githubAfter: "でもっとプロジェクトを見る",
       statusLabels: {
@@ -250,11 +244,6 @@ export const translations: Record<Locale, Translations> = {
           description:
             "体感温度と個人の寒暑感に基づいてコーディネートを提案する天気アプリ。AIが好みを学習して提案を最適化します。",
           category: "天気 / ライフスタイル",
-        },
-        thoughtArticulator: {
-          description:
-            "会話形式のプロンプトで思考を明確に言語化するAIジャーナリングアプリ。より深く考え、より上手に書く。",
-          category: "生産性 / AI",
         },
         nemuke: {
           description: "新しいものを作っています。お楽しみに。",
@@ -344,7 +333,7 @@ export const translations: Record<Locale, Translations> = {
       title1: "我构建的",
       title2: "作品。",
       description:
-        "从天气应用到 AI 日记工具——真实产品，交付给真实用户。",
+        "从天气应用到季节数据 API——真实产品，交付给真实用户。",
       githubBefore: "更多项目在",
       githubAfter: "",
       statusLabels: {
@@ -357,11 +346,6 @@ export const translations: Record<Locale, Translations> = {
           description:
             "一款根据体感温度和个人冷热敏感度推荐每日穿搭的天气应用。AI 随时间学习您的偏好。",
           category: "天气 / 生活",
-        },
-        thoughtArticulator: {
-          description:
-            "一款 AI 驱动的日记应用，通过对话式提示帮助您清晰表达思想。思考更深，写作更好。",
-          category: "效率 / AI",
         },
         nemuke: {
           description: "新项目正在开发中，敬请期待。",

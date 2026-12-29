@@ -20,10 +20,6 @@ Jun Gu is a software engineer and the founder of KoS LLC (合同会社KoS), a so
 An AI-powered weather app for iOS that suggests daily outfit recommendations based on feels-like temperature and personal cold/heat sensitivity. Built with React Native, Expo, TypeScript, and Firebase. Available on the App Store.
 - URL: https://apps.apple.com/jp/app/%E3%81%82%E3%81%A4%E3%81%95%E3%82%80/id6758752165
 
-### Thought Articulator
-An AI-powered journaling web application that helps users articulate their thoughts through conversational prompts. Designed to improve thinking clarity and writing quality.
-- URL: https://thoughtartic.xyz/
-
 ### Nemuke
 A new product currently in development. Details coming soon.
 

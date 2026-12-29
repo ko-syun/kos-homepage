@@ -82,18 +82,6 @@ export default function StructuredData() {
     author: { "@type": "Person", name: "Jun Gu" },
   };
 
-  const thoughtArticulatorSchema = {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    name: "Thought Articulator",
-    applicationCategory: "ProductivityApplication",
-    operatingSystem: "Web",
-    description:
-      "AI-powered journaling app that helps articulate thoughts through conversational prompts.",
-    url: "https://thoughtartic.xyz/",
-    author: { "@type": "Person", name: "Jun Gu" },
-  };
-
   return (
     <>
       <script
@@ -111,12 +99,6 @@ export default function StructuredData() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(atsusamuSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(thoughtArticulatorSchema),
-        }}
       />
     </>
   );
